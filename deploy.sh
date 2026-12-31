@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Usage: ./deploy.sh YOUR_GITHUB_USERNAME
 set -e; cd "$(dirname "$0")"; U=${1:?GitHub username required}
 [ -d .git ] || { git init; git branch -M main; }
 git add .; git commit -m "Publish learn4u.tech" || true
