@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% assign t = site.data.topics | where: "name", page.topic | first %}
+<article class="wrap narrow post"><a class="back" href="{{ '/articles.html' | relative_url }}">← All articles</a>
+<span class="tag">{{ t.icon | default: "💡" }} {{ page.topic | default: "General" }}</span><h1>{{ page.title }}</h1>
+<p class="meta">{{ page.date | date: "%Y-%m-%d" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read · by Mohamed Khaled El-Hamdy</p>
+{% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+<div class="content">{{ content }}</div>
+<div class="share"><button type="button" id="copy">🔗 Copy link</button></div></article>
+{% assign rel = site.posts | where: "topic", page.topic %}
+<section class="wrap"><h2 class="sec">More articles</h2><div class="grid">{% assign n = 0 %}{% for p in rel %}{% if p.url != page.url and n < 3 %}{% include card.html post=p %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% if n == 0 %}{% for p in site.posts limit:4 %}{% if p.url != page.url %}{% include card.html post=p %}{% endif %}{% endfor %}{% endif %}</div></section>

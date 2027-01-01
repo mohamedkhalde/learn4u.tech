@@ -1,0 +1,4 @@
+{% assign cp = include.post %}{% assign t = site.data.topics | where: "name", cp.topic | first %}
+<a class="card" href="{{ cp.url | relative_url }}" data-cat="{{ cp.topic }}" data-text="{{ cp.title | append: ' ' | append: cp.summary | downcase | escape }}">
+<span class="tag">{{ t.icon | default: "💡" }} {{ cp.topic | default: "General" }}</span><h3>{{ cp.title }}</h3><p>{{ cp.summary }}</p>
+<span class="meta">{{ cp.date | date: "%Y-%m-%d" }} · {{ cp.content | number_of_words | divided_by: 200 | plus: 1 }} min read</span></a>

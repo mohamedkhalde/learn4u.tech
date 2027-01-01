@@ -1,0 +1,17 @@
+title: learn4u.tech
+description: Practical ELV & ICT articles for engineers — CCTV, networking, Wi-Fi, fibre, PA/VA.
+url: "https://learn4u.tech"
+baseurl: ""
+timezone: Africa/Cairo
+future: true
+author: Mohamed Khaled El-Hamdy
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/articles/:slug.html" }
+exclude: [README.md, publish.bat, auto-sync.bat, deploy.sh, .pages.yml]

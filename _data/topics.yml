@@ -1,0 +1,7 @@
+- { name: "CCTV", icon: "📹" }
+- { name: "Networking", icon: "🌐" }
+- { name: "Wi-Fi", icon: "📶" }
+- { name: "Fiber & Cabling", icon: "🧵" }
+- { name: "PA/VA & Security", icon: "🔊" }
+- { name: "Access Control", icon: "🚪" }
+- { name: "General", icon: "💡" }

@@ -1,5 +1,3 @@
 # learn4u.tech
-
-Practical ELV & ICT articles by Mohamed Khaled El-Hamdy. Static site hosted on GitHub Pages.
-
-Update: `git add . && git commit -m "update" && git push`
+Jekyll site on GitHub Pages. Write articles at https://app.pagescms.org (repo: learn4u.tech).
+Articles live in `_posts/` as Markdown. Topics list: `_data/topics.yml`.

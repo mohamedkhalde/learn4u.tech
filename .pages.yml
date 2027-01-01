@@ -1,0 +1,38 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, topic, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: topic
+        label: Topic
+        type: select
+        required: true
+        options:
+          values: ["CCTV", "Networking", "Wi-Fi", "Fiber & Cabling", "PA/VA & Security", "Access Control", "General"]
+      - { name: summary, label: Short summary (shown on cards), type: text, required: true }
+      - { name: cover, label: Cover image (optional), type: image }
+      - { name: published, label: Published, type: boolean, default: true }
+      - name: body
+        label: Article
+        type: rich-text
+        options:
+          preserve:
+            - { start: '{{', end: '}}' }
+            - { start: '{%', end: '%}' }
+  - name: topics
+    label: Topics list
+    type: file
+    path: _data/topics.yml
+    list: true
+    fields:
+      - { name: name, label: Topic name, type: string }
+      - { name: icon, label: Emoji icon, type: string }

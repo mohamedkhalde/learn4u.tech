@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% if page.title %}{% assign pt = page.title | append: " — learn4u.tech" %}{% else %}{% assign pt = "learn4u.tech — ELV & ICT Articles" %}{% endif %}
+<title>{{ pt }}</title><meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<meta property="og:title" content="{{ pt | escape }}"><meta property="og:description" content="{{ page.summary | default: site.description | escape }}">
+<meta name="theme-color" content="#F97316"><link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head>
+<body><header class="top"><div class="wrap bar"><a class="logo" href="{{ '/' | relative_url }}">{% include logo.html size=38 %}<span>learn4u<span class="dot">.tech</span><small>ELV &amp; ICT Hub</small></span></a>
+<nav><a href="{{ '/' | relative_url }}" class="{% if page.nav == 'home' %}active{% endif %}">Home</a><a href="{{ '/articles.html' | relative_url }}" class="{% if page.nav == 'articles' or page.layout == 'post' %}active{% endif %}">Articles</a><a href="{{ '/about.html' | relative_url }}" class="{% if page.nav == 'about' %}active{% endif %}">About</a><button id="theme" aria-label="Toggle theme" type="button">🌓</button></nav></div></header>
+<main>{{ content }}</main>
+<footer><div class="wrap foot"><div class="fl">{% include logo.html size=30 %}<div><strong>learn4u.tech</strong><br><span class="muted">Practical ELV &amp; ICT knowledge for engineers.</span></div></div>
+<div class="muted">© <span id="yr"></span> Mohamed Khaled El-Hamdy · <a href="https://www.linkedin.com/in/mohamedke" target="_blank" rel="noopener">LinkedIn</a><br>Articles are general educational guidance. Always follow your project specification and local authority requirements.</div></div></footer>
+<script src="{{ '/assets/main.js' | relative_url }}"></script></body></html>
