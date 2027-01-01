@@ -1,20 +1,23 @@
 ---
-title: "Fibre Optic Loss Budget: A Simple Walkthrough"
-topic: "Fiber & Cabling"
-summary: "Single-mode vs multimode, connector and splice losses, and how to check that a link will pass testing."
+title: "Fiber Optic Loss Budget: A Simple Walkthrough"
+topic: Fiber & Cabling
+summary: >-
+  Single-mode vs multimode, connector and splice losses, and how to check that a
+  link will pass testing.
+published: true
 ---
 Before you approve a fibre backbone, check that the link loss stays inside the application's power budget.
 
 ## Loss budget formula
 
 ```
-Link loss = (length × fibre attenuation) + (connector pairs × loss) + (splices × loss)
+Link loss = (length × fiber attenuation) + (connector pairs × loss) + (splices × loss)
 ```
 
 ## Typical maximum values (ANSI/TIA-568)
 
 | Component | Max loss |
-|---|---|
+| --------------------------- | --------- |
 | Multimode @ 850 nm | 3.5 dB/km |
 | Single-mode (inside plant) | 1.0 dB/km |
 | Single-mode (outside plant) | 0.5 dB/km |
